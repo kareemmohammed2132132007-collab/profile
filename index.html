@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kareem Mohammed | Web Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Reset */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Roboto',sans-serif; background:#f0f4f8; scroll-behavior:smooth;}
+a {text-decoration:none;}
+
+/* Navbar */
+nav {position:fixed; top:0; width:100%; background:rgba(0,119,182,0.9); display:flex; justify-content:center; padding:15px 0; z-index:100; transition:0.3s;}
+nav a {color:white; margin:0 20px; font-weight:700; transition:0.3s;}
+nav a:hover {color:#ffd60a;}
+
+/* Hero */
+header {height:100vh; background:linear-gradient(to right, #0077b6, #0096c7); color:white; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:0 20px;}
+header h1 {font-size:3em; margin-bottom:10px;}
+header p {font-size:1.2em; max-width:700px; margin-bottom:20px;}
+header img {width:180px; height:180px; border-radius:50%; border:4px solid white; object-fit:cover; transition:transform 0.3s;}
+header img:hover {transform:scale(1.05);}
+
+/* Sections */
+section {padding:80px 20px; max-width:1100px; margin:auto;}
+h2 {text-align:center; margin-bottom:50px; color:#0077b6; position:relative;}
+h2::after {content:''; width:60px; height:3px; background:#ffd60a; display:block; margin:10px auto 0; border-radius:2px;}
+
+/* Projects */
+.projects, .skills, .contact {display:flex; flex-wrap:wrap; justify-content:center; gap:25px;}
+.project, .skill, .contact-item {background:white; padding:25px; border-radius:10px; width:280px; box-shadow:0 8px 15px rgba(0,0,0,0.1); text-align:center; transition:transform 0.3s, box-shadow 0.3s;}
+.project:hover, .skill:hover, .contact-item:hover {transform:translateY(-5px); box-shadow:0 12px 20px rgba(0,0,0,0.2);}
+.project a {display:inline-block; margin-top:10px; color:#0077b6; font-weight:700; transition:0.3s;}
+.project a:hover {color:#ffd60a;}
+
+/* Skills bars */
+.skill {position:relative; font-weight:700; color:#0077b6; padding-top:10px;}
+.skill-bar {height:10px; background:#ddd; border-radius:5px; margin-top:10px; overflow:hidden;}
+.skill-fill {height:10px; background:#0077b6; width:0%; border-radius:5px; transition:width 1s;}
+
+/* Contact links */
+.contact-item a {color:#0077b6; font-weight:700; transition:0.3s;}
+.contact-item a:hover {color:#ffd60a;}
+
+/* Footer */
+footer {text-align:center; padding:20px; background:#0077b6; color:white; margin-top:40px;}
+
+/* Responsive */
+@media(max-width:768px){ .project, .skill, .contact-item{ width:90%; } }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero -->
+<header>
+<h1>Kareem Mohammed</h1>
+<p>Passionate Web Developer building modern web applications using HTML, CSS, JavaScript, PHP, and Laravel. Focused on practical projects to strengthen my skills and prepare for the professional world.</p>
+<!-- Replace 'yourphoto.jpg' with your own image -->
+<img src="1.jpeg" alt="Kareem Mohammed">
+</header>
+
+<!-- About -->
+<section id="about">
+<h2>About Me</h2>
+<p>I am a dedicated Web Developer specializing in Fullstack development. I enjoy creating interactive websites, learning new technologies, and delivering real-world projects with clean and modern designs.</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<div class="project">
+<h3>Online Store (E-commerce)</h3>
+<p>A full-featured online store with product listings, shopping cart, checkout system, and admin panel for managing products and orders.</p>
+<p>Technologies: HTML, CSS, JavaScript, PHP, Laravel, MySQL</p>
+<a href="#">View Project</a>
+</div>
+<div class="project">
+<h3>Blog System</h3>
+<p>A blogging platform allowing users to write, edit, and publish articles easily.</p>
+<p>Technologies: Laravel, Livewire, PHP</p>
+<a href="#">View Project</a>
+</div>
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>A personal portfolio to showcase my projects and skills in an attractive way.</p>
+<p>Technologies: HTML, CSS, JavaScript</p>
+<a href="#">View Project</a>
+</div>
+<div class="project">
+<h3>Task Manager</h3>
+<p>An interactive task management app to track daily tasks with CRUD operations.</p>
+<p>Technologies: Laravel, Livewire, PHP, MySQL</p>
+<a href="#">View Project</a>
+</div>
+<div class="project">
+<h3>Weather App</h3>
+<p>A dynamic weather application fetching real-time data using API integration.</p>
+<p>Technologies: JavaScript, HTML, CSS, API</p>
+<a href="#">View Project</a>
+</div>
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">HTML
+<div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+<div class="skill">CSS
+<div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+<div class="skill">JavaScript
+<div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+<div class="skill">PHP
+<div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+<div class="skill">Laravel
+<div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div></div>
+<div class="skill">Livewire
+<div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div></div>
+<div class="skill">Git
+<div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="contact">
+<div class="contact-item">
+<h3>Email</h3>
+<p>kareem.mohammed.
+  2132132007@gmail.com</p>
+</div>
+<div class="contact-item">
+<h3>GitHub</h3>
+<p><a href="https://github.com/kareemmohammed2132132007-collab">github.com/
+  kareemmohammed2132132007-collab</a></p>
+</div>
+<div class="contact-item">
+<h3>LinkedIn</h3>
+<p><a href="#">linkedin.com/in/kareem</a></p>
+</div>
+</div>
+</section>
+
+<footer>
+&copy; 2026 Kareem Mohammed. All rights reserved.
+</footer>
+
+<script>
+// Skills bar animation on scroll
+window.addEventListener('scroll', () => {
+const skills = document.querySelectorAll('.skill-fill');
+const triggerBottom = window.innerHeight / 5 * 4;
+skills.forEach(skill => {
+const skillTop = skill.getBoundingClientRect().top;
+if(skillTop < triggerBottom){ skill.style.width = skill.style.width; }
+});
+});
+</script>
+
+</body>
+</html>
